@@ -258,7 +258,7 @@ export default function Portfolio() {
             </button>
             {/* BOTÓN CV ACTUALIZADO CON TARGET_BLANK */}
             <a 
-              href="/public/cv.pdf" 
+              href="/cv.pdf" 
               target="_blank" 
               rel="noopener noreferrer"
               className="px-8 py-3 rounded-full border border-gray-300 dark:border-slate-700 hover:bg-gray-100 dark:hover:bg-slate-800 transition-all flex items-center gap-2"
@@ -304,7 +304,7 @@ export default function Portfolio() {
               {/* Container de la imagen */}
               <div className="relative bg-slate-900 rounded-2xl p-1 overflow-hidden">
                 <img 
-                  src="/public/foto1.png" 
+                  src="/foto1.png" 
                   alt="Yair Pereda" 
                   className="w-full h-auto aspect-square object-cover rounded-xl transition-all duration-500"
                 />
